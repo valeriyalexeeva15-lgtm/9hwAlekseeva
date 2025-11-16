@@ -5,6 +5,7 @@ namespace _9hwAlekseeva
     {
         static void Main(string[] args)
         {
+            //1
             MathTools math = new MathTools();
             Console.WriteLine($"7 + 3 = {math.Add(7, 3)}");
             Console.WriteLine($"7 * 3 = {math.Multiply(7, 3)}");
